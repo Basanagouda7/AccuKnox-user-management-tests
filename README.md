@@ -62,7 +62,7 @@ AccuKnox-user-management-tests/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/AccuKnox-user-management-tests.git
+git clone https://github.com/Basanagouda7/AccuKnox-user-management-tests.git
 cd AccuKnox-user-management-tests
 ```
 
